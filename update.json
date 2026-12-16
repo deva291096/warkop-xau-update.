@@ -1,13 +1,13 @@
 {
-  "versionCode": 130,
-  "versionName": "1.3.0",
-  "apkUrl": "https://raw.githubusercontent.com/deva291096/warkop-xau-update./main/Warkop-XAU-Signal-v1.3.0.apk",
-  "sha256": "5f0f9f5ccbcc82a0a1ee3eb011709ec89cd087a321bf68a988bee76e62154f92",
-  "size": 3219040,
+  "versionCode": 131,
+  "versionName": "1.3.1",
+  "apkUrl": "https://raw.githubusercontent.com/deva291096/warkop-xau-update./main/Warkop-XAU-Signal-v1.3.1.apk",
+  "sha256": "74c3eb943b18c6c9697633c55f6e0c5c9c3dacdbb1eeff4786875d00cb23e922",
+  "size": 3219936,
   "minVersionCode": 0,
   "notes": [
-    "Pembaruan otomatis: aplikasi mendeteksi versi baru dan memperbaruinya langsung dari dalam aplikasi",
-    "Menu Edukasi: 20 strategi dengan animasi candle",
-    "Perbaikan tampilan header (chip PRO)"
+    "Gold (XAU/USD): signal lebih sensitif, momentum kecil lebih cepat terdeteksi dan keyakinan tinggi lebih cepat muncul",
+    "Gold: target Stop Loss dan Take Profit lebih dekat agar cocok untuk pergerakan cepat",
+    "Pasangan lain (forex, perak, minyak) tidak berubah"
   ]
 }
