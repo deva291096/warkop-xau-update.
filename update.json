@@ -1,13 +1,14 @@
 {
-  "versionCode": 131,
-  "versionName": "1.3.1",
-  "apkUrl": "https://raw.githubusercontent.com/deva291096/warkop-xau-update./main/Warkop-XAU-Signal-v1.3.1.apk",
-  "sha256": "74c3eb943b18c6c9697633c55f6e0c5c9c3dacdbb1eeff4786875d00cb23e922",
-  "size": 3219936,
+  "versionCode": 140,
+  "versionName": "1.4.0",
+  "apkUrl": "https://raw.githubusercontent.com/deva291096/warkop-xau-update./main/Warkop-XAU-Signal-v1.4.0.apk",
+  "sha256": "bfca1af54dcafc5e679eb5a10ee3f3ba9bee36df25a23613c198b1e6f8e162f0",
+  "size": 3229676,
   "minVersionCode": 0,
   "notes": [
-    "Gold (XAU/USD): signal lebih sensitif, momentum kecil lebih cepat terdeteksi dan keyakinan tinggi lebih cepat muncul",
-    "Gold: target Stop Loss dan Take Profit lebih dekat agar cocok untuk pergerakan cepat",
-    "Pasangan lain (forex, perak, minyak) tidak berubah"
+    "Baru: Prediksi High News XAU/USD di tab Berita (sub-tab Prediksi High News)",
+    "Hanya berita USD berdampak tinggi: jam rilis, forecast, prediksi BUY/SELL, persentase, dan peringatan kemungkinan spike",
+    "Analisis dibantu AI; bila AI tidak tersedia otomatis memakai hitungan rumus",
+    "Pembaruan prediksi: tiap 3 jam, tiap 2 jam saat H-1, dan penentuan akhir 5 menit sebelum rilis (selama aplikasi terbuka)"
   ]
 }
