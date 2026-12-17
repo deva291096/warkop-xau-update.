@@ -1,13 +1,15 @@
 {
-  "versionCode": 150,
-  "versionName": "1.5.0",
-  "apkUrl": "https://raw.githubusercontent.com/deva291096/warkop-xau-update./main/Warkop-XAU-Signal-v1.5.0.apk",
-  "sha256": "530855daac2a1b8e398e9256153d3ae17e8192bba8f5fe43303d707171cd05fb",
-  "size": 3223592,
+  "versionCode": 170,
+  "versionName": "1.7.0",
+  "apkUrl": "https://raw.githubusercontent.com/deva291096/warkop-xau-update./main/Warkop-XAU-Signal-v1.7.0.apk",
+  "sha256": "14918b8fe0a99574ccecdaa407a5449d09178e2abda6b91fa515744696c23c18",
+  "size": 3281737,
   "minVersionCode": 0,
   "notes": [
-    "Prediksi High News kini dianalisis oleh server pusat: otomatis, tanpa perlu menekan analisa",
-    "Hasil prediksi (BUY/SELL, persentase, kemungkinan spike) langsung tampil di tab Berita",
-    "Lebih ringan dan aman: tidak ada kunci layanan di dalam aplikasi"
+    "Tampilan baru yang lebih rapi dan nyaman dibaca: warna kopi hangat, huruf baru, tanpa emoji berlebihan",
+    "Pilihan Mode, Pasar, dan Instrumen dirapikan agar tidak membingungkan",
+    "Hasil signal lebih jelas: BUY/SELL besar, Entry, SL, TP tersusun rapi dan tetap bisa diketuk untuk menyalin",
+    "Gerakan antar layar lebih halus (jendela, tombol, bar keyakinan)",
+    "Animasi dan isi menu Edukasi tidak berubah"
   ]
 }
