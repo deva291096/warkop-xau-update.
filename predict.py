@@ -187,7 +187,7 @@ def formula(g, hl, now):
     return {'arah': arah, 'conf': conf, 'spike': spike, 'score': score, 'reason': 'Hitungan berita: ' + '; '.join(parts) + '.'}
 
 # ───────────── AI (permintaan singkat) ─────────────
-ROUTES = [('g', 'gemini-2.5-flash'), ('g', 'gemini-flash-latest'), ('v', 'gemini-2.5-flash')]
+ROUTES = [('g', 'gemini-3.5-flash-lite'), ('g', 'gemini-3.1-flash-lite'), ('g', 'gemini-3.5-flash')]   # model lama (2.5) sudah ditutup untuk kunci baru
 def route_url(r):
     return ('https://generativelanguage.googleapis.com/v1beta/models/' if r[0] == 'g' else 'https://aiplatform.googleapis.com/v1/publishers/google/models/') + r[1] + ':generateContent'
 
