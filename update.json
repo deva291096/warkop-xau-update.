@@ -1,12 +1,12 @@
 {
-  "versionCode": 171,
-  "versionName": "1.7.1",
-  "apkUrl": "https://raw.githubusercontent.com/deva291096/warkop-xau-update./main/Warkop-XAU-Signal-v1.7.1.apk",
-  "sha256": "d33cb8c03f3cc252ecfcaa0ae21a1ff2983be4e3f592ceea7a9dbf5cf4e0822c",
-  "size": 3281821,
+  "versionCode": 172,
+  "versionName": "1.7.2",
+  "apkUrl": "https://raw.githubusercontent.com/deva291096/warkop-xau-update./main/Warkop-XAU-Signal-v1.7.2.apk",
+  "sha256": "9153d1944a357a9ca890d229a1d18d6bb8cca2c2c3e36a6a21be5352a78faa05",
+  "size": 2691371,
   "minVersionCode": 0,
   "notes": [
-    "Tampilan dirapatkan: jarak antar bagian dan ukuran huruf dikecilkan sehingga layar tidak terlalu panjang",
-    "Animasi hasil signal hanya muncul sekali setelah menekan Cek signal, tidak berulang saat ganti pasangan"
+    "Perbaikan keamanan pemasangan: aplikasi kini dibangun sebagai versi rilis agar tidak mudah ditandai peringatan",
+    "Tidak ada perubahan tampilan dan fitur"
   ]
 }
