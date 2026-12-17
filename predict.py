@@ -24,7 +24,8 @@ def http(url, headers=None, data=None, timeout=20):
         with urllib.request.urlopen(req, timeout=timeout) as r:
             return r.status, r.read().decode('utf-8', 'replace')
     except urllib.error.HTTPError as e:
-        return e.code, ''
+        try: return e.code, e.read().decode('utf-8', 'replace')
+        except Exception: return e.code, ''
     except Exception:
         return 0, ''
 
@@ -272,7 +273,28 @@ def build_output(gs, state):
                      'res': rec['res'] if rec else None})
     return outg
 
+def cek_ai():
+    """Uji kunci AI (manual lewat workflow 'cek-ai'): permintaan sangat kecil, hanya status yang dicetak (kunci tidak pernah dicetak)."""
+    key = os.environ.get('GEMINI_API_KEY', '').strip()
+    if not key: print('HASIL: GEMINI_API_KEY belum diisi di Secrets'); return 1
+    print('panjang kunci: %d, awalan: %s...' % (len(key), key[:3]))
+    body = json.dumps({'contents': [{'role': 'user', 'parts': [{'text': 'Jawab HANYA JSON: {"arah":"BUY","yakin":50,"spike":"TIDAK","alasan":"tes"}'}]}], 'generationConfig': {'maxOutputTokens': 256, 'responseMimeType': 'application/json'}}).encode()
+    for r in ROUTES:
+        st, tx = http(route_url(r), {'Content-Type': 'application/json', 'x-goog-api-key': key}, body, 30)
+        msg = ''
+        if st != 200:
+            try: msg = (json.loads(tx).get('error') or {}).get('message', '')[:140].replace(key, '***')
+            except Exception: msg = tx[:100].replace(key, '***')
+        ok_ = False
+        if st == 200:
+            try: ok_ = parse_ai(''.join(p.get('text', '') for p in json.loads(tx)['candidates'][0]['content']['parts'])) is not None
+            except Exception: ok_ = False
+        print('rute %s/%s -> HTTP %s %s %s' % (r[0], r[1], st, 'JAWABAN OK' if ok_ else '', msg))
+        if ok_: print('HASIL: AI BERFUNGSI lewat rute %s/%s' % r); return 0
+    print('HASIL: semua rute gagal (lihat pesan di atas)'); return 2
+
 def main():
+    if '--cek-ai' in sys.argv: return cek_ai()
     now = int(time.time())
     try: old = json.load(open(OUT, encoding='utf-8'))
     except Exception: old = {}
