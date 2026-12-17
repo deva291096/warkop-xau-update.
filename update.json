@@ -1,15 +1,12 @@
 {
-  "versionCode": 170,
-  "versionName": "1.7.0",
-  "apkUrl": "https://raw.githubusercontent.com/deva291096/warkop-xau-update./main/Warkop-XAU-Signal-v1.7.0.apk",
-  "sha256": "14918b8fe0a99574ccecdaa407a5449d09178e2abda6b91fa515744696c23c18",
-  "size": 3281737,
+  "versionCode": 171,
+  "versionName": "1.7.1",
+  "apkUrl": "https://raw.githubusercontent.com/deva291096/warkop-xau-update./main/Warkop-XAU-Signal-v1.7.1.apk",
+  "sha256": "d33cb8c03f3cc252ecfcaa0ae21a1ff2983be4e3f592ceea7a9dbf5cf4e0822c",
+  "size": 3281821,
   "minVersionCode": 0,
   "notes": [
-    "Tampilan baru yang lebih rapi dan nyaman dibaca: warna kopi hangat, huruf baru, tanpa emoji berlebihan",
-    "Pilihan Mode, Pasar, dan Instrumen dirapikan agar tidak membingungkan",
-    "Hasil signal lebih jelas: BUY/SELL besar, Entry, SL, TP tersusun rapi dan tetap bisa diketuk untuk menyalin",
-    "Gerakan antar layar lebih halus (jendela, tombol, bar keyakinan)",
-    "Animasi dan isi menu Edukasi tidak berubah"
+    "Tampilan dirapatkan: jarak antar bagian dan ukuran huruf dikecilkan sehingga layar tidak terlalu panjang",
+    "Animasi hasil signal hanya muncul sekali setelah menekan Cek signal, tidak berulang saat ganti pasangan"
   ]
 }
