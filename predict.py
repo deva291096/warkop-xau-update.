@@ -281,6 +281,7 @@ def main():
     if not ok and not ev:
         print('kalender tidak terbaca; berkas lama dipertahankan'); return 0
     gs = groups_of(ev, now); n = 0
+    print('kalender: %d berita USD High (7 hari) -> %d slot; terjauh: %s' % (len(ev), len(gs), time.strftime('%d/%m %H:%M', time.gmtime(ev[-1]['t'])) + ' UTC' if ev else '-'))
     for g in gs:
         if n >= 4: break
         d = due(g, state.get(g['key']), now)
