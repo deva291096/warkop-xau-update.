@@ -279,11 +279,14 @@ def cek_ai():
     if not key: print('HASIL: GEMINI_API_KEY belum diisi di Secrets'); return 1
     print('panjang kunci: %d, awalan: %s...' % (len(key), key[:3]))
     body = json.dumps({'contents': [{'role': 'user', 'parts': [{'text': 'Jawab HANYA JSON: {"arah":"BUY","yakin":50,"spike":"TIDAK","alasan":"tes"}'}]}], 'generationConfig': {'maxOutputTokens': 256, 'responseMimeType': 'application/json'}}).encode()
+    st0, tx0 = http('https://generativelanguage.googleapis.com/v1beta/models?pageSize=100', {'x-goog-api-key': key}, None, 20)
+    try: print('model tersedia (HTTP %s): %s' % (st0, ', '.join(m['name'].split('/')[-1] for m in json.loads(tx0).get('models', []) if 'generateContent' in (m.get('supportedGenerationMethods') or []))[:900]))
+    except Exception: print('daftar model: HTTP', st0, tx0[:160].replace(key, '***'))
     for r in ROUTES:
         st, tx = http(route_url(r), {'Content-Type': 'application/json', 'x-goog-api-key': key}, body, 30)
         msg = ''
         if st != 200:
-            try: msg = (json.loads(tx).get('error') or {}).get('message', '')[:140].replace(key, '***')
+            try: msg = (json.loads(tx).get('error') or {}).get('message', '')[:300].replace(key, '***')
             except Exception: msg = tx[:100].replace(key, '***')
         ok_ = False
         if st == 200:
