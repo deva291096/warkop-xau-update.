@@ -23,3 +23,10 @@ get('FXSSI halaman', 'https://fxssi.com/tools/current-ratio?filter=XAUUSD')
 get('Investing.com teknikal', 'https://www.investing.com/currencies/xau-usd-technical')
 get('Dukascopy sentimen', 'https://www.dukascopy.com/swiss/english/marketwatch/sentiment/')
 get('Finviz forex', 'https://finviz.com/forex.ashx')
+import sys
+if '--fxssi' in sys.argv:
+    b = get('FXSSI penuh', 'https://c.fxssi.com/api/current-ratio?filter=XAUUSD&rand=1', None, {'Referer': 'https://fxssi.com/tools/current-ratio'})
+    try:
+        print('FULL', json.dumps(json.loads(b))[:3500])
+    except Exception as e:
+        print('parse gagal', e)
