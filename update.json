@@ -1,12 +1,13 @@
 {
-  "versionCode": 172,
-  "versionName": "1.7.2",
-  "apkUrl": "https://raw.githubusercontent.com/deva291096/warkop-xau-update./main/Warkop-XAU-Signal-v1.7.2.apk",
-  "sha256": "9153d1944a357a9ca890d229a1d18d6bb8cca2c2c3e36a6a21be5352a78faa05",
-  "size": 2691371,
+  "versionCode": 173,
+  "versionName": "1.7.3",
+  "apkUrl": "https://raw.githubusercontent.com/deva291096/warkop-xau-update./main/Warkop-XAU-Signal-v1.7.3.apk",
+  "sha256": "882d800d499a3f42896dc20b9623deddcac2df657fc496651be9d36817d35c32",
+  "size": 2691819,
   "minVersionCode": 0,
   "notes": [
-    "Perbaikan keamanan pemasangan: aplikasi kini dibangun sebagai versi rilis agar tidak mudah ditandai peringatan",
-    "Tidak ada perubahan tampilan dan fitur"
+    "Tab Akun lebih rapi dan privat: data diri (WhatsApp, alamat, kota), ID akun, dan status data pasar kini disembunyikan di menu dan baru tampil setelah ditekan",
+    "Email di tab Akun disamarkan",
+    "Ringkasan paket dan sisa masa aktif PRO tampil lebih jelas"
   ]
 }
