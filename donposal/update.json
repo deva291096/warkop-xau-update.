@@ -1,23 +1,20 @@
 {
-  "versionCode": 210,
-  "versionName": "2.1.0",
+  "versionCode": 211,
+  "versionName": "2.1.1",
   "windows": {
-    "url": "https://raw.githubusercontent.com/deva291096/warkop-xau-update./main/donposal/Donposal-v2.1.0.exe",
-    "sha256": "d428165c74145b08fafb3cb119726c7404eca3bdcc4af6b1754dbdb42ab22974",
-    "size": 35947008
+    "url": "https://raw.githubusercontent.com/deva291096/warkop-xau-update./main/donposal/Donposal-v2.1.1.exe",
+    "sha256": "d2736441bd8a46b27697c48a6c89804ab72290c9e69cac1b49c83d6e0bf2ebb5",
+    "size": 38818816
   },
   "macos": {
-    "url": "https://raw.githubusercontent.com/deva291096/warkop-xau-update./main/donposal/Donposal-v2.1.0-macOS.zip",
-    "sha256": "8689b8ec76dbaa36bcea1b99e22fb678d65f03b82fbb502f4524fa6aa57f7708",
-    "size": 31498659
+    "url": "https://raw.githubusercontent.com/deva291096/warkop-xau-update./main/donposal/Donposal-v2.1.1-macOS.zip",
+    "sha256": "4cffc6fb6d27ed5cfcb567aca2a9f90849d3d1c2f280ee4811ac02adb3e1b8ad",
+    "size": 31503652
   },
   "notes": [
-    "Signal lebih cepat: keluar zona pair dan EMA dibaca dari harga live, tanpa menunggu candle tutup.",
-    "Signal sekarang DIKUNCI: entry, SL, dan TP tidak lagi ikut harga setelah sinyal muncul.",
-    "Setiap sinyal otomatis dicatat sebagai posisi virtual dan dipantau sampai kena TP atau SL.",
-    "Tab baru \"Riwayat\": hasil TP/SL, win rate, total pip, rata-rata R.",
-    "Setelah TP/SL, pair menunggu momentum baru sebelum open lagi.",
-    "Auto-trade MT5 tetap bisa dinyalakan: order asli hanya tambahan di atas posisi virtual.",
-    "Pembaruan otomatis: versi baru diunduh, diverifikasi, lalu dipasang sendiri."
+    "Perbaikan: Donposal.exe tidak mau terbuka di VPS / Windows tanpa kartu grafis.",
+    "Otomatis beralih ke mode grafis alternatif (DirectX/WARP) bila OpenGL tidak tersedia.",
+    "Kesalahan startup dicatat di donposal_error.log (folder %LOCALAPPDATA%\\Donposal) dan ditampilkan sebagai pesan.",
+    "Opsi manual: jalankan Donposal.exe --wgpu atau --glow untuk memilih mode grafis."
   ]
 }
