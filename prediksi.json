@@ -19,14 +19,14 @@
    ],
    "res": {
     "arah": "BUY",
-    "conf": 67,
+    "conf": 35,
     "spike": "DUA_ARAH",
-    "reason": "Core PCE turun ke 0.2% lemahkan USD, tapi GDP sesuai perkiraan bikin pasar goyang sebentar sebelum emas lanjut naik.",
+    "reason": "PCE diprediksi melambat, ini sentimen positif buat emas. Volatilitas tinggi pas rilis, tapi tren pemulihan pasca-Fed masih kuat buat dorong harga naik. (Catatan: hitungan berita berbeda arah, jadi keyakinan diturunkan.)",
     "mode": "ai",
-    "ts": 1797776451,
+    "ts": 1797791914,
     "final": false
    }
   }
  ],
- "updated": 1797776451
+ "updated": 1797791914
 }
