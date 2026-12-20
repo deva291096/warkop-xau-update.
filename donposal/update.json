@@ -1,21 +1,19 @@
 {
-  "versionCode": 213,
-  "versionName": "2.1.3",
+  "versionCode": 220,
+  "versionName": "2.2.0",
   "windows": {
-    "url": "https://raw.githubusercontent.com/deva291096/warkop-xau-update./main/donposal/Donposal-v2.1.3.exe",
-    "sha256": "d888ff15c308417bb84626bc5b7d5a4ab81acccb33bb6991659f12d715905b5a",
-    "size": 36038144
+    "url": "https://raw.githubusercontent.com/deva291096/warkop-xau-update./main/donposal/Donposal-v2.2.0.exe",
+    "sha256": "83e57d91f39a5c485fbe5452a4776f9fb2d6074f905f7ca2b922e9e4938b6f54",
+    "size": 36056576
   },
   "macos": {
-    "url": "https://raw.githubusercontent.com/deva291096/warkop-xau-update./main/donposal/Donposal-v2.1.3-macOS.zip",
-    "sha256": "03499bb80d3e19607e3321a6f7eb0ca183b13a6ac70ceee7fbbbcd7db1c95590",
-    "size": 31564756
+    "url": "https://raw.githubusercontent.com/deva291096/warkop-xau-update./main/donposal/Donposal-v2.2.0-macOS.zip",
+    "sha256": "24ca741c223241b903f59d1d39ca082d96c1b5290cd7413aa2b5e81b2d5b2c76",
+    "size": 31580538
   },
   "notes": [
-    "Perbaikan: Donposal.exe tidak mau terbuka di VPS tanpa kartu grafis.",
-    "Ditambah mode gambar CPU (tanpa OpenGL/DirectX), dipakai otomatis bila OpenGL bawaan Windows tidak ada.",
-    "Ukuran file kembali kecil (Mesa dan wgpu dibuang).",
-    "Kesalahan startup dicatat di donposal_error.log (folder %LOCALAPPDATA%\\Donposal).",
-    "Opsi manual: Donposal.exe --cpu atau --glow."
+    "Baru: tombol \"Export ke PDF\" di tab Riwayat. Seluruh riwayat hasil signal disimpan jadi PDF (folder Dokumen) lalu langsung dibuka.",
+    "PDF memuat ringkasan (total, TP, SL, win rate, pip, R, profit factor) dan tabel lengkap, terbaru di atas.",
+    "Mode gambar CPU otomatis untuk VPS tanpa OpenGL tetap ada."
   ]
 }
