@@ -1,20 +1,21 @@
 {
-  "versionCode": 211,
-  "versionName": "2.1.1",
+  "versionCode": 212,
+  "versionName": "2.1.2",
   "windows": {
-    "url": "https://raw.githubusercontent.com/deva291096/warkop-xau-update./main/donposal/Donposal-v2.1.1.exe",
-    "sha256": "d2736441bd8a46b27697c48a6c89804ab72290c9e69cac1b49c83d6e0bf2ebb5",
-    "size": 38818816
+    "url": "https://raw.githubusercontent.com/deva291096/warkop-xau-update./main/donposal/Donposal-v2.1.2.exe",
+    "sha256": "5302099ed8dbb486cbb4e7e15ce48663792f287596f6ec917e7cc4dd9455593d",
+    "size": 61859328
   },
   "macos": {
-    "url": "https://raw.githubusercontent.com/deva291096/warkop-xau-update./main/donposal/Donposal-v2.1.1-macOS.zip",
-    "sha256": "4cffc6fb6d27ed5cfcb567aca2a9f90849d3d1c2f280ee4811ac02adb3e1b8ad",
-    "size": 31503652
+    "url": "https://raw.githubusercontent.com/deva291096/warkop-xau-update./main/donposal/Donposal-v2.1.2-macOS.zip",
+    "sha256": "94138c1ddd98ab0c25bc9a010b29200cc68aaaafeda43ec6acb737168cb11ac2",
+    "size": 31504791
   },
   "notes": [
-    "Perbaikan: Donposal.exe tidak mau terbuka di VPS / Windows tanpa kartu grafis.",
-    "Otomatis beralih ke mode grafis alternatif (DirectX/WARP) bila OpenGL tidak tersedia.",
-    "Kesalahan startup dicatat di donposal_error.log (folder %LOCALAPPDATA%\\Donposal) dan ditampilkan sebagai pesan.",
-    "Opsi manual: jalankan Donposal.exe --wgpu atau --glow untuk memilih mode grafis."
+    "Perbaikan: Donposal.exe tidak mau terbuka di VPS tanpa kartu grafis.",
+    "Sekarang membawa OpenGL software (Mesa) sendiri; dipakai otomatis bila OpenGL bawaan Windows tidak ada.",
+    "Urutan otomatis: OpenGL bawaan, OpenGL software, lalu DirectX (wgpu).",
+    "Kesalahan startup dicatat di donposal_error.log (folder %LOCALAPPDATA%\\Donposal).",
+    "Opsi manual: Donposal.exe --soft, --wgpu, atau --glow."
   ]
 }
