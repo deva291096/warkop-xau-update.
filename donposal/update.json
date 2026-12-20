@@ -1,21 +1,21 @@
 {
-  "versionCode": 212,
-  "versionName": "2.1.2",
+  "versionCode": 213,
+  "versionName": "2.1.3",
   "windows": {
-    "url": "https://raw.githubusercontent.com/deva291096/warkop-xau-update./main/donposal/Donposal-v2.1.2.exe",
-    "sha256": "5302099ed8dbb486cbb4e7e15ce48663792f287596f6ec917e7cc4dd9455593d",
-    "size": 61859328
+    "url": "https://raw.githubusercontent.com/deva291096/warkop-xau-update./main/donposal/Donposal-v2.1.3.exe",
+    "sha256": "d888ff15c308417bb84626bc5b7d5a4ab81acccb33bb6991659f12d715905b5a",
+    "size": 36038144
   },
   "macos": {
-    "url": "https://raw.githubusercontent.com/deva291096/warkop-xau-update./main/donposal/Donposal-v2.1.2-macOS.zip",
-    "sha256": "94138c1ddd98ab0c25bc9a010b29200cc68aaaafeda43ec6acb737168cb11ac2",
-    "size": 31504791
+    "url": "https://raw.githubusercontent.com/deva291096/warkop-xau-update./main/donposal/Donposal-v2.1.3-macOS.zip",
+    "sha256": "03499bb80d3e19607e3321a6f7eb0ca183b13a6ac70ceee7fbbbcd7db1c95590",
+    "size": 31564756
   },
   "notes": [
     "Perbaikan: Donposal.exe tidak mau terbuka di VPS tanpa kartu grafis.",
-    "Sekarang membawa OpenGL software (Mesa) sendiri; dipakai otomatis bila OpenGL bawaan Windows tidak ada.",
-    "Urutan otomatis: OpenGL bawaan, OpenGL software, lalu DirectX (wgpu).",
+    "Ditambah mode gambar CPU (tanpa OpenGL/DirectX), dipakai otomatis bila OpenGL bawaan Windows tidak ada.",
+    "Ukuran file kembali kecil (Mesa dan wgpu dibuang).",
     "Kesalahan startup dicatat di donposal_error.log (folder %LOCALAPPDATA%\\Donposal).",
-    "Opsi manual: Donposal.exe --soft, --wgpu, atau --glow."
+    "Opsi manual: Donposal.exe --cpu atau --glow."
   ]
 }
