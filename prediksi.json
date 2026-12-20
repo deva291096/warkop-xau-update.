@@ -1,1 +1,32 @@
-{"v":1,"groups":[]}
+{
+ "v": 1,
+ "groups": [
+  {
+   "key": "1798032600",
+   "t": 1798032600,
+   "titles": "Core PCE Price Index m/m + Final GDP q/q",
+   "events": [
+    {
+     "title": "Core PCE Price Index m/m",
+     "forecast": "0.2%",
+     "previous": "0.3%"
+    },
+    {
+     "title": "Final GDP q/q",
+     "forecast": "4.3%",
+     "previous": "4.3%"
+    }
+   ],
+   "res": {
+    "arah": "BUY",
+    "conf": 48,
+    "spike": "TURUN",
+    "reason": "Hitungan berita: berita terbaru belum cukup jelas; ekspektasi data condong melemahkan dolar.",
+    "mode": "rumus",
+    "ts": 1797753711,
+    "final": false
+   }
+  }
+ ],
+ "updated": 1797753711
+}
