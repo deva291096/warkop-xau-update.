@@ -18,15 +18,15 @@
     }
    ],
    "res": {
-    "arah": "BUY",
-    "conf": 35,
+    "arah": "SELL",
+    "conf": 62,
     "spike": "DUA_ARAH",
-    "reason": "PCE diprediksi melambat, ini sentimen positif buat emas. Volatilitas tinggi pas rilis, tapi tren pemulihan pasca-Fed masih kuat buat dorong harga naik. (Catatan: hitungan berita berbeda arah, jadi keyakinan diturunkan.)",
+    "reason": "PCE dan GDP AS berpotensi kuat, dolar lanjut rally bikin emas tertekan meski ada momen liburan.",
     "mode": "ai",
-    "ts": 1797791914,
+    "ts": 1797803703,
     "final": false
    }
   }
  ],
- "updated": 1797791914
+ "updated": 1797803703
 }
