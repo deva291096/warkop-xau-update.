@@ -19,14 +19,14 @@
    ],
    "res": {
     "arah": "BUY",
-    "conf": 48,
-    "spike": "TURUN",
-    "reason": "Hitungan berita: berita terbaru belum cukup jelas; ekspektasi data condong melemahkan dolar.",
-    "mode": "rumus",
-    "ts": 1797753711,
+    "conf": 67,
+    "spike": "DUA_ARAH",
+    "reason": "Core PCE turun ke 0.2% lemahkan USD, tapi GDP sesuai perkiraan bikin pasar goyang sebentar sebelum emas lanjut naik.",
+    "mode": "ai",
+    "ts": 1797776451,
     "final": false
    }
   }
  ],
- "updated": 1797753711
+ "updated": 1797776451
 }
