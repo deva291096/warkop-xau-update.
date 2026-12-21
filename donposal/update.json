@@ -1,19 +1,19 @@
 {
-  "versionCode": 220,
-  "versionName": "2.2.0",
+  "versionCode": 221,
+  "versionName": "2.2.1",
   "windows": {
-    "url": "https://raw.githubusercontent.com/deva291096/warkop-xau-update./main/donposal/Donposal-v2.2.0.exe",
-    "sha256": "83e57d91f39a5c485fbe5452a4776f9fb2d6074f905f7ca2b922e9e4938b6f54",
-    "size": 36056576
+    "url": "https://raw.githubusercontent.com/deva291096/warkop-xau-update./main/donposal/Donposal-v2.2.1.exe",
+    "sha256": "349b2ec2cdafbb3c2400cdc02dbcef33863d632a24e40b56c6bbe97f2a096d1d",
+    "size": 36057600
   },
   "macos": {
-    "url": "https://raw.githubusercontent.com/deva291096/warkop-xau-update./main/donposal/Donposal-v2.2.0-macOS.zip",
-    "sha256": "24ca741c223241b903f59d1d39ca082d96c1b5290cd7413aa2b5e81b2d5b2c76",
-    "size": 31580538
+    "url": "https://raw.githubusercontent.com/deva291096/warkop-xau-update./main/donposal/Donposal-v2.2.1-macOS.zip",
+    "sha256": "b2610fd26ac1467fdea916526a4c8a1b134c1bcf74af8493055eab53c1efdf06",
+    "size": 31580695
   },
   "notes": [
-    "Baru: tombol \"Export ke PDF\" di tab Riwayat. Seluruh riwayat hasil signal disimpan jadi PDF (folder Dokumen) lalu langsung dibuka.",
-    "PDF memuat ringkasan (total, TP, SL, win rate, pip, R, profit factor) dan tabel lengkap, terbaru di atas.",
-    "Mode gambar CPU otomatis untuk VPS tanpa OpenGL tetap ada."
+    "Perbaikan konfirmasi DXY: sinyal baru muncul setelah candle H4 DXY benar-benar TUTUP di luar zona Donposal (bukan sekadar harga menyentuh).",
+    "Pair tetap cepat: begitu EMA/harga memenuhi rule, sinyal langsung muncul dan tidak berubah sampai TP/SL.",
+    "Setelan DXY live dimatikan otomatis untuk semua pengguna; bisa diubah di Pengaturan, bagian Gaya & Zona."
   ]
 }
