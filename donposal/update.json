@@ -1,19 +1,19 @@
 {
-  "versionCode": 231,
-  "versionName": "2.3.1",
+  "versionCode": 240,
+  "versionName": "2.4.0",
   "windows": {
-    "url": "https://raw.githubusercontent.com/deva291096/warkop-xau-update./main/donposal/Donposal-v2.3.1.exe",
-    "sha256": "b74add7e19f6221d43769baf56abc9e4fb9661ee5680e43543083c9d0dc686aa",
-    "size": 36064768
+    "url": "https://raw.githubusercontent.com/deva291096/warkop-xau-update./main/donposal/Donposal-v2.4.0.exe",
+    "sha256": "1e8dd8e153019f5cfbc71e8f61e27838af2a6e950be701944716cd9f83c609fe",
+    "size": 36065280
   },
   "macos": {
-    "url": "https://raw.githubusercontent.com/deva291096/warkop-xau-update./main/donposal/Donposal-v2.3.1-macOS.zip",
-    "sha256": "5ef7dc3cf81725f0819fdc87ef0d8ecb93348a3b37503c5af2e734ac66683698",
-    "size": 31586130
+    "url": "https://raw.githubusercontent.com/deva291096/warkop-xau-update./main/donposal/Donposal-v2.4.0-macOS.zip",
+    "sha256": "9ebe50bfe0a1a233ce462c1d1cc65581a179cdd1ff287c108692e64980bf0de0",
+    "size": 31587491
   },
   "notes": [
-    "Baru: setelan \"DXY wajib memberi sinyal kebalikan\" di Pengaturan, GAYA & ZONA. Dicentang (bawaan) = DXY wajib searah. Dimatikan = DXY hanya nilai tambah.",
-    "Bila dimatikan, kartu SIAP OPEN diberi label \"DXY mendukung\" atau \"tanpa DXY\"; pair tetap harus keluar zona dan EMA H1 searah.",
-    "Aturan lain tetap: pair keluar zona = candle H1 tutup di luar zona, DXY = candle H4 tutup di luar zona."
+    "Zona Donposal baru (bawaan): ambil close candle H4 tertinggi sampai terendah di minggu pertama bulan, dimulai dari hari Senin pertama (sesuai Pak Hengki Rahman).",
+    "Sumber zona lama (FIRST_WEEK_MONTH, PREV_WEEK, PREV_DAY, AUTO) tetap ada di Pengaturan, GAYA & ZONA, pilihan Sumber zona.",
+    "Setelan zona semua pengguna otomatis dipindah ke FIRST_MONDAY_CLOSE."
   ]
 }
