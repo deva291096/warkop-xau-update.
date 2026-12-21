@@ -1,19 +1,20 @@
 {
-  "versionCode": 221,
-  "versionName": "2.2.1",
+  "versionCode": 222,
+  "versionName": "2.2.2",
   "windows": {
-    "url": "https://raw.githubusercontent.com/deva291096/warkop-xau-update./main/donposal/Donposal-v2.2.1.exe",
-    "sha256": "349b2ec2cdafbb3c2400cdc02dbcef33863d632a24e40b56c6bbe97f2a096d1d",
-    "size": 36057600
+    "url": "https://raw.githubusercontent.com/deva291096/warkop-xau-update./main/donposal/Donposal-v2.2.2.exe",
+    "sha256": "755c6d0f8a4cf512be874c8c381de89a4f4fb73defb29bc0b5fb721776db2b8c",
+    "size": 36056064
   },
   "macos": {
-    "url": "https://raw.githubusercontent.com/deva291096/warkop-xau-update./main/donposal/Donposal-v2.2.1-macOS.zip",
-    "sha256": "b2610fd26ac1467fdea916526a4c8a1b134c1bcf74af8493055eab53c1efdf06",
-    "size": 31580695
+    "url": "https://raw.githubusercontent.com/deva291096/warkop-xau-update./main/donposal/Donposal-v2.2.2-macOS.zip",
+    "sha256": "9d3d450ef22af0ec0973343fb45aaa9e52236f6542c47db0d897202c15f59b2c",
+    "size": 31580684
   },
   "notes": [
-    "Perbaikan konfirmasi DXY: sinyal baru muncul setelah candle H4 DXY benar-benar TUTUP di luar zona Donposal (bukan sekadar harga menyentuh).",
-    "Pair tetap cepat: begitu EMA/harga memenuhi rule, sinyal langsung muncul dan tidak berubah sampai TP/SL.",
-    "Setelan DXY live dimatikan otomatis untuk semua pengguna; bisa diubah di Pengaturan, bagian Gaya & Zona."
+    "Daftar SIAP OPEN sekarang hanya menampilkan pair yang benar-benar lolos semua rule dan siap open.",
+    "Kartu \"cadangan\" (misalnya yang kena SKIP risiko > ATR atau masih di dalam zona) tidak ditampilkan lagi.",
+    "Alasan pair lain tidak siap tetap bisa dilihat di PANTAUAN SEMUA PAIR (tab Siap Open, bagian bawah).",
+    "Posisi virtual yang berjalan tetap tampil di SINYAL AKTIF."
   ]
 }
