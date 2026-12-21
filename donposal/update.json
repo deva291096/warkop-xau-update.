@@ -1,18 +1,20 @@
 {
-  "versionCode": 251,
-  "versionName": "2.5.1",
+  "versionCode": 252,
+  "versionName": "2.5.2",
   "windows": {
-    "url": "https://raw.githubusercontent.com/deva291096/warkop-xau-update./main/donposal/Donposal-v2.5.1.exe",
-    "sha256": "28d60a160c23f5b8aff5bfb6a67dd540d5f2edee6444db4d63c7a36c214d4ca6",
+    "url": "https://raw.githubusercontent.com/deva291096/warkop-xau-update./main/donposal/Donposal-v2.5.2.exe",
+    "sha256": "fe415942ceb15b0f447f9b19abd96a59660d67bd532ad0fed94e56f2a13af252",
     "size": 36066304
   },
   "macos": {
-    "url": "https://raw.githubusercontent.com/deva291096/warkop-xau-update./main/donposal/Donposal-v2.5.1-macOS.zip",
-    "sha256": "7a3a426766a14177c02ce53f83d7ade51127604dbdf2da1640da761b4dba77b4",
-    "size": 31589005
+    "url": "https://raw.githubusercontent.com/deva291096/warkop-xau-update./main/donposal/Donposal-v2.5.2-macOS.zip",
+    "sha256": "184bfd6b01b51acd9a3f4f76316bdb8cf7c44332e3c3db4ee07ab77afb6a8f18",
+    "size": 31589341
   },
   "notes": [
-    "TP sekarang skala 1:1 terhadap SL (mode RR, rasio 1.0) untuk gaya SWING maupun HARIAN. Berlaku untuk semua pengguna.",
-    "Bisa diubah di Pengaturan, bagian TP/SL (mode TP dan rasio RR)."
+    "Stop loss sekarang di tepi zona Donposal: BUY di bawah batas bawah zona, SELL di atas batas atas zona (ditambah toleransi zona dan buffer), untuk gaya SWING maupun HARIAN.",
+    "TP tetap skala 1:1 terhadap SL. Jadi jarak entry ke TP sama dengan entry ke SL di tepi zona.",
+    "Bila SL di tepi zona terlalu jauh (melebihi batas risiko x ATR), pair tetap di-SKIP seperti sebelumnya.",
+    "Bisa diubah di Pengaturan, bagian TP/SL (mode SL)."
   ]
 }
