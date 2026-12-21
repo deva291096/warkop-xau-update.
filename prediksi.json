@@ -18,15 +18,15 @@
     }
    ],
    "res": {
-    "arah": "SELL",
-    "conf": 62,
-    "spike": "DUA_ARAH",
-    "reason": "PCE dan GDP AS berpotensi kuat, dolar lanjut rally bikin emas tertekan meski ada momen liburan.",
+    "arah": "BUY",
+    "conf": 35,
+    "spike": "NAIK",
+    "reason": "Core PCE diprediksi melandai, bikin USD melemah dan kasih angin segar buat emas naik jelang data rilis. (Catatan: hitungan berita berbeda arah, jadi keyakinan diturunkan.)",
     "mode": "ai",
-    "ts": 1797803703,
+    "ts": 1797834644,
     "final": false
    }
   }
  ],
- "updated": 1797803703
+ "updated": 1797834644
 }
