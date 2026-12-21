@@ -1,20 +1,22 @@
 {
-  "versionCode": 222,
-  "versionName": "2.2.2",
+  "versionCode": 230,
+  "versionName": "2.3.0",
   "windows": {
-    "url": "https://raw.githubusercontent.com/deva291096/warkop-xau-update./main/donposal/Donposal-v2.2.2.exe",
-    "sha256": "755c6d0f8a4cf512be874c8c381de89a4f4fb73defb29bc0b5fb721776db2b8c",
-    "size": 36056064
+    "url": "https://raw.githubusercontent.com/deva291096/warkop-xau-update./main/donposal/Donposal-v2.3.0.exe",
+    "sha256": "c377834376c67a150a11b9b60c74457b2d9c206879acfaf3629e4dd031d938a6",
+    "size": 36061696
   },
   "macos": {
-    "url": "https://raw.githubusercontent.com/deva291096/warkop-xau-update./main/donposal/Donposal-v2.2.2-macOS.zip",
-    "sha256": "9d3d450ef22af0ec0973343fb45aaa9e52236f6542c47db0d897202c15f59b2c",
-    "size": 31580684
+    "url": "https://raw.githubusercontent.com/deva291096/warkop-xau-update./main/donposal/Donposal-v2.3.0-macOS.zip",
+    "sha256": "49b1b89b52af9f449457977887c6605aa66ac39da565d0d2d6c3754beaf64775",
+    "size": 31584607
   },
   "notes": [
-    "Daftar SIAP OPEN sekarang hanya menampilkan pair yang benar-benar lolos semua rule dan siap open.",
-    "Kartu \"cadangan\" (misalnya yang kena SKIP risiko > ATR atau masih di dalam zona) tidak ditampilkan lagi.",
-    "Alasan pair lain tidak siap tetap bisa dilihat di PANTAUAN SEMUA PAIR (tab Siap Open, bagian bawah).",
-    "Posisi virtual yang berjalan tetap tampil di SINYAL AKTIF."
+    "Aturan sinyal disesuaikan dengan Pak Hengki Rahman: DXY keluar zona H4 = candle H4 harus tutup di luar zona; pair keluar zona = candle H1 harus tutup di luar zona.",
+    "Bila DXY atau salah satu pair berkorelasi masih di dalam zona, sinyal/OP belum muncul (\"Tunggu semua pair keluar zona\").",
+    "Daftar SIAP OPEN hanya menampilkan pair yang benar-benar siap.",
+    "Baru: tombol \"Batalkan sinyal ini\" di kartu SINYAL AKTIF (hitungan dihapus, tidak masuk Riwayat, pair langsung dicek ulang).",
+    "Baru: tombol Export ke PDF di tab Riwayat dan mode gambar CPU untuk VPS (versi sebelumnya).",
+    "Semua aturan bisa diubah di Pengaturan, bagian GAYA & ZONA."
   ]
 }
