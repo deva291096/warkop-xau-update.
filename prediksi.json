@@ -19,14 +19,14 @@
    ],
    "res": {
     "arah": "SELL",
-    "conf": 75,
-    "spike": "DUA_ARAH",
-    "reason": "Data PCE yang diprediksi melambat bisa memicu volatilitas, tapi tren yield obligasi tinggi dan penguatan USD tetap menekan harga emas ke bawah.",
+    "conf": 66,
+    "spike": "TURUN",
+    "reason": "Berita PCE dan yield tinggi bikin emas tertekan ke bawah, tren pasar lagi bearish jelang rilis data.",
     "mode": "ai",
-    "ts": 1797868822,
+    "ts": 1797893659,
     "final": false
    }
   }
  ],
- "updated": 1797868822
+ "updated": 1797893659
 }
