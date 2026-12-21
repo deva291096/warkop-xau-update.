@@ -1,20 +1,18 @@
 {
-  "versionCode": 250,
-  "versionName": "2.5.0",
+  "versionCode": 251,
+  "versionName": "2.5.1",
   "windows": {
-    "url": "https://raw.githubusercontent.com/deva291096/warkop-xau-update./main/donposal/Donposal-v2.5.0.exe",
-    "sha256": "28ecfe2e706af5cc372956ab4c01ff24ab8a81ab612646c93cb9a10e5f465967",
+    "url": "https://raw.githubusercontent.com/deva291096/warkop-xau-update./main/donposal/Donposal-v2.5.1.exe",
+    "sha256": "28d60a160c23f5b8aff5bfb6a67dd540d5f2edee6444db4d63c7a36c214d4ca6",
     "size": 36066304
   },
   "macos": {
-    "url": "https://raw.githubusercontent.com/deva291096/warkop-xau-update./main/donposal/Donposal-v2.5.0-macOS.zip",
-    "sha256": "efa9c36aa1eca2dd82ce02211f30e8ebddc4606e6ca7dbb2599b2e716e1ccf83",
-    "size": 31588795
+    "url": "https://raw.githubusercontent.com/deva291096/warkop-xau-update./main/donposal/Donposal-v2.5.1-macOS.zip",
+    "sha256": "7a3a426766a14177c02ce53f83d7ade51127604dbdf2da1640da761b4dba77b4",
+    "size": 31589005
   },
   "notes": [
-    "Zona Donposal diperbaiki sesuai Pak Hengki Rahman: zona dibuat ulang tiap hari Senin, diambil dari close candle H4 tertinggi sampai terendah pada hari Senin itu, dan berlaku sampai Senin berikutnya.",
-    "Sebelum candle H4 Senin pertama tutup, zona Senin pekan lalu dipakai sementara.",
-    "Pilihan zona lain tetap ada di Pengaturan, GAYA & ZONA, Sumber zona.",
-    "Setelan zona semua pengguna otomatis dipindah ke WEEK_MONDAY_CLOSE."
+    "TP sekarang skala 1:1 terhadap SL (mode RR, rasio 1.0) untuk gaya SWING maupun HARIAN. Berlaku untuk semua pengguna.",
+    "Bisa diubah di Pengaturan, bagian TP/SL (mode TP dan rasio RR)."
   ]
 }
