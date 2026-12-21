@@ -18,15 +18,15 @@
     }
    ],
    "res": {
-    "arah": "BUY",
-    "conf": 35,
-    "spike": "NAIK",
-    "reason": "Core PCE diprediksi melandai, bikin USD melemah dan kasih angin segar buat emas naik jelang data rilis. (Catatan: hitungan berita berbeda arah, jadi keyakinan diturunkan.)",
+    "arah": "SELL",
+    "conf": 75,
+    "spike": "DUA_ARAH",
+    "reason": "Data PCE yang diprediksi melambat bisa memicu volatilitas, tapi tren yield obligasi tinggi dan penguatan USD tetap menekan harga emas ke bawah.",
     "mode": "ai",
-    "ts": 1797834644,
+    "ts": 1797868822,
     "final": false
    }
   }
  ],
- "updated": 1797834644
+ "updated": 1797868822
 }
