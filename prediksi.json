@@ -18,15 +18,15 @@
     }
    ],
    "res": {
-    "arah": "SELL",
-    "conf": 66,
-    "spike": "TURUN",
-    "reason": "Berita PCE dan yield tinggi bikin emas tertekan ke bawah, tren pasar lagi bearish jelang rilis data.",
+    "arah": "BUY",
+    "conf": 35,
+    "spike": "DUA_ARAH",
+    "reason": "Data PCE sesuai/turun tipis bikin dolar melemah, emas berpeluang mantul naik setelah sempat tertekan. (Catatan: hitungan berita berbeda arah, jadi keyakinan diturunkan.)",
     "mode": "ai",
-    "ts": 1797893659,
+    "ts": 1797910654,
     "final": false
    }
   }
  ],
- "updated": 1797893659
+ "updated": 1797910654
 }
