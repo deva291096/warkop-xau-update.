@@ -1,13 +1,14 @@
 {
-  "versionCode": 173,
-  "versionName": "1.7.3",
-  "apkUrl": "https://raw.githubusercontent.com/deva291096/warkop-xau-update./main/Warkop-XAU-Signal-v1.7.3.apk",
-  "sha256": "882d800d499a3f42896dc20b9623deddcac2df657fc496651be9d36817d35c32",
-  "size": 2691819,
+  "versionCode": 180,
+  "versionName": "1.8.0",
+  "apkUrl": "https://raw.githubusercontent.com/deva291096/warkop-xau-update./main/Warkop-XAU-Signal-v1.8.0.apk",
+  "sha256": "a9865f6aff206e974f54885b77dde769cce433470ec158a2ee37762f813a034b",
+  "size": 2694909,
   "minVersionCode": 0,
   "notes": [
-    "Tab Akun lebih rapi dan privat: data diri (WhatsApp, alamat, kota), ID akun, dan status data pasar kini disembunyikan di menu dan baru tampil setelah ditekan",
-    "Email di tab Akun disamarkan",
-    "Ringkasan paket dan sisa masa aktif PRO tampil lebih jelas"
+    "Info baru \"Gabung member PRO\": cara ikut PRO lewat broker partner Warkop XAUUSD (Juno, Juno Cent, HFM, Vantage), minimal deposit $20",
+    "Tombol \"Hubungi Admin via WhatsApp\" langsung membuka WhatsApp dengan pesan yang sudah terisi (email akun, ID akun, broker); tinggal tekan Kirim",
+    "Info tampil di tab Akun untuk pengguna FREE dan otomatis sekali sehari; tidak tampil untuk pengguna PRO aktif",
+    "Cara persetujuan PRO tidak berubah (tetap diaktifkan admin)"
   ]
 }
