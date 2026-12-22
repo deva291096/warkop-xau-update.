@@ -18,15 +18,15 @@
     }
    ],
    "res": {
-    "arah": "BUY",
-    "conf": 35,
-    "spike": "DUA_ARAH",
-    "reason": "Data PCE sesuai/turun tipis bikin dolar melemah, emas berpeluang mantul naik setelah sempat tertekan. (Catatan: hitungan berita berbeda arah, jadi keyakinan diturunkan.)",
+    "arah": "SELL",
+    "conf": 74,
+    "spike": "TURUN",
+    "reason": "PCE dan GDP kuat bikin yield AS naik, emas makin tertekan jebol di bawah $3,600.",
     "mode": "ai",
-    "ts": 1797910654,
+    "ts": 1797936323,
     "final": false
    }
   }
  ],
- "updated": 1797910654
+ "updated": 1797936323
 }
