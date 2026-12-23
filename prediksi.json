@@ -1,32 +1,5 @@
 {
  "v": 1,
- "groups": [
-  {
-   "key": "1798032600",
-   "t": 1798032600,
-   "titles": "Core PCE Price Index m/m + Final GDP q/q",
-   "events": [
-    {
-     "title": "Core PCE Price Index m/m",
-     "forecast": "0.2%",
-     "previous": "0.3%"
-    },
-    {
-     "title": "Final GDP q/q",
-     "forecast": "4.3%",
-     "previous": "4.3%"
-    }
-   ],
-   "res": {
-    "arah": "BUY",
-    "conf": 35,
-    "spike": "DUA_ARAH",
-    "reason": "Data PCE sesuai atau lebih rendah bisa bikin USD loyo, emas langsung mantul naik walau sentimen awal masih nekan. (Catatan: hitungan berita berbeda arah, jadi keyakinan diturunkan.)",
-    "mode": "ai",
-    "ts": 1798017027,
-    "final": false
-   }
-  }
- ],
- "updated": 1798017027
+ "groups": [],
+ "updated": 1798043678
 }
