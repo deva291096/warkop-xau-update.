@@ -19,14 +19,14 @@
    ],
    "res": {
     "arah": "SELL",
-    "conf": 35,
+    "conf": 69,
     "spike": "TURUN",
-    "reason": "Data Core PCE diprediksi turun dan GDP kuat, dolar AS berpotensi menguat menekan harga emas lebih dalam. (Catatan: hitungan berita berbeda arah, jadi keyakinan diturunkan.)",
+    "reason": "PCE diproyeksi solid, emas tertekan koreksi lanjutan.",
     "mode": "ai",
-    "ts": 1797978496,
+    "ts": 1797993923,
     "final": false
    }
   }
  ],
- "updated": 1797978496
+ "updated": 1797993923
 }
