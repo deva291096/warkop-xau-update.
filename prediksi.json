@@ -18,15 +18,15 @@
     }
    ],
    "res": {
-    "arah": "SELL",
-    "conf": 69,
-    "spike": "TURUN",
-    "reason": "PCE diproyeksi solid, emas tertekan koreksi lanjutan.",
+    "arah": "BUY",
+    "conf": 35,
+    "spike": "DUA_ARAH",
+    "reason": "Data PCE sesuai atau lebih rendah bisa bikin USD loyo, emas langsung mantul naik walau sentimen awal masih nekan. (Catatan: hitungan berita berbeda arah, jadi keyakinan diturunkan.)",
     "mode": "ai",
-    "ts": 1797993923,
+    "ts": 1798017027,
     "final": false
    }
   }
  ],
- "updated": 1797993923
+ "updated": 1798017027
 }
