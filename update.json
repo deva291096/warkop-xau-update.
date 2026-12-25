@@ -1,12 +1,17 @@
 {
-  "versionCode": 201,
-  "versionName": "1.10.1",
-  "apkUrl": "https://raw.githubusercontent.com/deva291096/warkop-xau-update./main/Warkop-XAU-Signal-v1.10.1.apk",
-  "sha256": "3862128c74f186acdf8d6c37c2a4f157d12292323e88e3164799ef0dadcd3bc9",
-  "size": 2709098,
+  "versionCode": 210,
+  "versionName": "1.11.0",
+  "apkUrl": "https://raw.githubusercontent.com/deva291096/warkop-xau-update./main/Warkop-XAU-Signal-v1.11.0.apk",
+  "sha256": "4c0111e874e0281178c775fed48d75eb271e307365e755e96c3a620c0f2800db",
+  "size": 2713022,
   "minVersionCode": 0,
   "notes": [
-    "Perbaikan: zona Supply/Demand kini dideteksi dari pola asli (candle kecil lalu dorongan kuat), hanya zona segar yang belum ditembus; bila tidak ada, tidak digambar",
-    "Perbaikan: Support/Resistance memakai swing terdekat, label di mini-chart dipindah agar tidak tertimpa"
+    "Support/Resistance kini hanya level yang benar-benar teruji (klaster swing, minimal 2 sentuhan) dan dihitung dari harga entry, bukan dari candle lama.",
+    "Zona Supply/Demand lebih ketat: hanya zona segar (base lalu impuls kuat), zona yang sudah tembus tidak ditampilkan lagi.",
+    "Stop Loss tidak lagi berada di dalam zona Supply/Demand; jika SL yang aman terlalu lebar, muncul peringatan.",
+    "Filter anti-sinyal palsu: harga terlalu dekat Resistance/Support, fakeout/rejection, dan harga sudah terlalu jauh. Jika belum layak, status WAIT.",
+    "Label di chart tidak saling tumpuk dan tidak tertimpa candle; legenda Supply/Demand sesuai isi chart.",
+    "Kartu Level penting lebih rapi (Pivot, R1/R2, S1/S2 dengan format desimal yang benar).",
+    "Hari libur tetap diperiksa kesegaran datanya."
   ]
 }
