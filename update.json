@@ -1,13 +1,12 @@
 {
-  "versionCode": 200,
-  "versionName": "1.10.0",
-  "apkUrl": "https://raw.githubusercontent.com/deva291096/warkop-xau-update./main/Warkop-XAU-Signal-v1.10.0.apk",
-  "sha256": "0a72d04bee27da66e25f797d2a0442c931d4b788b8920f529dd226698ae12264",
-  "size": 2708358,
+  "versionCode": 201,
+  "versionName": "1.10.1",
+  "apkUrl": "https://raw.githubusercontent.com/deva291096/warkop-xau-update./main/Warkop-XAU-Signal-v1.10.1.apk",
+  "sha256": "3862128c74f186acdf8d6c37c2a4f157d12292323e88e3164799ef0dadcd3bc9",
+  "size": 2709098,
   "minVersionCode": 0,
   "notes": [
-    "Baru: indikator RSI, MACD dan ADX kini memakai rumus standar (Wilder) seperti TradingView/MT5, jadi angka lebih akurat",
-    "Baru: deteksi struktur pasar: swing high/low, Break of Structure, liquidity sweep, Fair Value Gap, pola Morning/Evening Star dan Inside Bar",
-    "Baru: chip sesi pasar (Asia, London, New York, Overlap) dan peringatan hari libur serta jam rollover"
+    "Perbaikan: zona Supply/Demand kini dideteksi dari pola asli (candle kecil lalu dorongan kuat), hanya zona segar yang belum ditembus; bila tidak ada, tidak digambar",
+    "Perbaikan: Support/Resistance memakai swing terdekat, label di mini-chart dipindah agar tidak tertimpa"
   ]
 }
