@@ -1,13 +1,14 @@
 {
-  "versionCode": 182,
-  "versionName": "1.8.2",
-  "apkUrl": "https://raw.githubusercontent.com/deva291096/warkop-xau-update./main/Warkop-XAU-Signal-v1.8.2.apk",
-  "sha256": "6011486588336fb8a83e243b826f49cfa910c1ae22acbfc724a25944cec52e10",
-  "size": 2696241,
+  "versionCode": 191,
+  "versionName": "1.9.1",
+  "apkUrl": "https://raw.githubusercontent.com/deva291096/warkop-xau-update./main/Warkop-XAU-Signal-v1.9.1.apk",
+  "sha256": "e0078b7be1de64c302ec05e9c84d6d965435b79246b7f7a891cd4ceecc1fba8e",
+  "size": 2704038,
   "minVersionCode": 0,
   "notes": [
-    "Data pasar lebih terjaga: kalau sumber utama terlambat, aplikasi otomatis berganti ke sumber lain agar candle tetap realtime",
-    "Kalau data tidak berhasil diambil saat pasar buka, signal tidak diberikan dan muncul pesan untuk menunggu sebentar (kuota tidak terpakai)",
-    "Candle yang sedang berjalan kini selalu mengikuti harga live"
+    "Baru: mini-chart candlestick (50 candle) di kartu signal lengkap Entry, SL, TP1, TP2, Support/Resistance, zona Supply/Demand",
+    "Baru: sematkan pair favorit (bintang) agar mudah dipilih",
+    "Baru: banner hitung mundur berita High USD berikutnya di tab Signal",
+    "Perbaikan: skala mini-chart tidak lagi tertarik zona Supply/Demand, candle tampil lebih besar"
   ]
 }
