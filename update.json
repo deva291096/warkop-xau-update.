@@ -1,14 +1,13 @@
 {
-  "versionCode": 191,
-  "versionName": "1.9.1",
-  "apkUrl": "https://raw.githubusercontent.com/deva291096/warkop-xau-update./main/Warkop-XAU-Signal-v1.9.1.apk",
-  "sha256": "e0078b7be1de64c302ec05e9c84d6d965435b79246b7f7a891cd4ceecc1fba8e",
-  "size": 2704038,
+  "versionCode": 200,
+  "versionName": "1.10.0",
+  "apkUrl": "https://raw.githubusercontent.com/deva291096/warkop-xau-update./main/Warkop-XAU-Signal-v1.10.0.apk",
+  "sha256": "0a72d04bee27da66e25f797d2a0442c931d4b788b8920f529dd226698ae12264",
+  "size": 2708358,
   "minVersionCode": 0,
   "notes": [
-    "Baru: mini-chart candlestick (50 candle) di kartu signal lengkap Entry, SL, TP1, TP2, Support/Resistance, zona Supply/Demand",
-    "Baru: sematkan pair favorit (bintang) agar mudah dipilih",
-    "Baru: banner hitung mundur berita High USD berikutnya di tab Signal",
-    "Perbaikan: skala mini-chart tidak lagi tertarik zona Supply/Demand, candle tampil lebih besar"
+    "Baru: indikator RSI, MACD dan ADX kini memakai rumus standar (Wilder) seperti TradingView/MT5, jadi angka lebih akurat",
+    "Baru: deteksi struktur pasar: swing high/low, Break of Structure, liquidity sweep, Fair Value Gap, pola Morning/Evening Star dan Inside Bar",
+    "Baru: chip sesi pasar (Asia, London, New York, Overlap) dan peringatan hari libur serta jam rollover"
   ]
 }
