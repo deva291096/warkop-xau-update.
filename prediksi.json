@@ -13,15 +13,15 @@
     }
    ],
    "res": {
-    "arah": "BUY",
-    "conf": 30,
-    "spike": "DUA_ARAH",
-    "reason": "Hitungan berita: berita terbaru belum cukup jelas.",
-    "mode": "rumus",
-    "ts": 1798389510,
+    "arah": "SELL",
+    "conf": 40,
+    "spike": "TURUN",
+    "reason": "Berita FOMC biasanya hawkish, ditambah sentimen berita emas dominan tertekan dan Dolar AS lagi kuat-kuatnya. (Catatan: hitungan berita berbeda arah, jadi keyakinan diturunkan.)",
+    "mode": "ai",
+    "ts": 1798405159,
     "final": false
    }
   }
  ],
- "updated": 1798389510
+ "updated": 1798405159
 }
