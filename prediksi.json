@@ -1,5 +1,27 @@
 {
  "v": 1,
- "groups": [],
- "updated": 1798043678
+ "groups": [
+  {
+   "key": "1798657200",
+   "t": 1798657200,
+   "titles": "FOMC Meeting Minutes",
+   "events": [
+    {
+     "title": "FOMC Meeting Minutes",
+     "forecast": "",
+     "previous": ""
+    }
+   ],
+   "res": {
+    "arah": "BUY",
+    "conf": 30,
+    "spike": "DUA_ARAH",
+    "reason": "Hitungan berita: berita terbaru belum cukup jelas.",
+    "mode": "rumus",
+    "ts": 1798364531,
+    "final": false
+   }
+  }
+ ],
+ "updated": 1798364531
 }
