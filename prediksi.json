@@ -14,14 +14,14 @@
    ],
    "res": {
     "arah": "SELL",
-    "conf": 39,
+    "conf": 76,
     "spike": "TURUN",
-    "reason": "Berita FOMC biasanya bikin dolar ngamuk. Judul berita juga dominan sebut emas tertekan penguatan USD. (Catatan: hitungan berita berbeda arah, jadi keyakinan diturunkan.)",
+    "reason": "Berita FOMC minutes condong hawkish bikin dolar makin kuat, emas kena tekanan jual dan lanjut turun.",
     "mode": "ai",
-    "ts": 1798418735,
+    "ts": 1798442924,
     "final": false
    }
   }
  ],
- "updated": 1798418735
+ "updated": 1798442924
 }
