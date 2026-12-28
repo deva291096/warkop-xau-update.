@@ -14,14 +14,14 @@
    ],
    "res": {
     "arah": "SELL",
-    "conf": 76,
-    "spike": "TURUN",
-    "reason": "Berita FOMC minutes condong hawkish bikin dolar makin kuat, emas kena tekanan jual dan lanjut turun.",
+    "conf": 73,
+    "spike": "DUA_ARAH",
+    "reason": "Sentimen hawkish Fed dan penguatan USD menekan emas. FOMC Minutes kemungkinan bikin volatil, tapi tren bearish masih dominan karena ekspektasi kenaikan suku bunga Januari.",
     "mode": "ai",
-    "ts": 1798442924,
+    "ts": 1798481021,
     "final": false
    }
   }
  ],
- "updated": 1798442924
+ "updated": 1798481021
 }
