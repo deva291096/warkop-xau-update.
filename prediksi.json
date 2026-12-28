@@ -14,14 +14,14 @@
    ],
    "res": {
     "arah": "SELL",
-    "conf": 40,
+    "conf": 39,
     "spike": "TURUN",
-    "reason": "Berita FOMC biasanya hawkish, ditambah sentimen berita emas dominan tertekan dan Dolar AS lagi kuat-kuatnya. (Catatan: hitungan berita berbeda arah, jadi keyakinan diturunkan.)",
+    "reason": "Berita FOMC biasanya bikin dolar ngamuk. Judul berita juga dominan sebut emas tertekan penguatan USD. (Catatan: hitungan berita berbeda arah, jadi keyakinan diturunkan.)",
     "mode": "ai",
-    "ts": 1798405159,
+    "ts": 1798418735,
     "final": false
    }
   }
  ],
- "updated": 1798405159
+ "updated": 1798418735
 }
