@@ -15,13 +15,13 @@
    "res": {
     "arah": "SELL",
     "conf": 35,
-    "spike": "DUA_ARAH",
-    "reason": "Risalah FOMC bisa bikin dolar goyang sebentar, tapi mayoritas sentimen masih dominan tertekan yield AS dan penguatan USD. (Catatan: hitungan berita berbeda arah, jadi keyakinan diturunkan.)",
+    "spike": "TURUN",
+    "reason": "FOMC minutes hawkish bikin USD kuat, emas tertekan jebol support di bawah. (Catatan: hitungan berita berbeda arah, jadi keyakinan diturunkan.)",
     "mode": "ai",
-    "ts": 1798562972,
+    "ts": 1798583314,
     "final": false
    }
   }
  ],
- "updated": 1798562972
+ "updated": 1798583314
 }
