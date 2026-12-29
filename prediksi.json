@@ -14,14 +14,14 @@
    ],
    "res": {
     "arah": "SELL",
-    "conf": 70,
-    "spike": "TURUN",
-    "reason": "Notulen FOMC berpotensi hawkish soal suku bunga, bikin USD menguat dan emas tertekan turun lanjutan.",
+    "conf": 35,
+    "spike": "DUA_ARAH",
+    "reason": "Sentimen pasar masih bearish dan dominasi dolar kuat. FOMC Minutes kemungkinan hawkish, bikin emas makin tertekan meski sempat ada volatilitas sesaat. (Catatan: hitungan berita berbeda arah, jadi keyakinan diturunkan.)",
     "mode": "ai",
-    "ts": 1798508758,
+    "ts": 1798534263,
     "final": false
    }
   }
  ],
- "updated": 1798508758
+ "updated": 1798534263
 }
