@@ -1,17 +1,14 @@
 {
-  "versionCode": 210,
-  "versionName": "1.11.0",
-  "apkUrl": "https://raw.githubusercontent.com/deva291096/warkop-xau-update./main/Warkop-XAU-Signal-v1.11.0.apk",
-  "sha256": "4c0111e874e0281178c775fed48d75eb271e307365e755e96c3a620c0f2800db",
-  "size": 2713022,
+  "versionCode": 220,
+  "versionName": "1.12.0",
+  "apkUrl": "https://raw.githubusercontent.com/deva291096/warkop-xau-update./main/Warkop-XAU-Signal-v1.12.0.apk",
+  "sha256": "c2ad6a204fa7e5129632f8a6af4150d43e498003321264ff2f274f59afdfe47b",
+  "size": 2719017,
   "minVersionCode": 0,
   "notes": [
-    "Support/Resistance kini hanya level yang benar-benar teruji (klaster swing, minimal 2 sentuhan) dan dihitung dari harga entry, bukan dari candle lama.",
-    "Zona Supply/Demand lebih ketat: hanya zona segar (base lalu impuls kuat), zona yang sudah tembus tidak ditampilkan lagi.",
-    "Stop Loss tidak lagi berada di dalam zona Supply/Demand; jika SL yang aman terlalu lebar, muncul peringatan.",
-    "Filter anti-sinyal palsu: harga terlalu dekat Resistance/Support, fakeout/rejection, dan harga sudah terlalu jauh. Jika belum layak, status WAIT.",
-    "Label di chart tidak saling tumpuk dan tidak tertimpa candle; legenda Supply/Demand sesuai isi chart.",
-    "Kartu Level penting lebih rapi (Pivot, R1/R2, S1/S2 dengan format desimal yang benar).",
-    "Hari libur tetap diperiksa kesegaran datanya."
+    "Program Affiliator baru: menu Akun > Program Affiliator berisi aturan, pendaftaran lewat WhatsApp, kode undangan pribadi, dan dashboard saldo.",
+    "Saat daftar akun baru ada kolom Kode undangan (opsional) untuk mengisi kode affiliator.",
+    "Fee affiliator 30% (Rp 60.000) per member yang menjadi PRO, masuk otomatis ke saldo pada aktivasi PRO pertama.",
+    "Tombol Cairkan fee untuk meminta pencairan kapan saja, tanpa batas minimal."
   ]
 }
