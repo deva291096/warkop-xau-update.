@@ -1,14 +1,13 @@
 {
-  "versionCode": 220,
-  "versionName": "1.12.0",
-  "apkUrl": "https://raw.githubusercontent.com/deva291096/warkop-xau-update./main/Warkop-XAU-Signal-v1.12.0.apk",
-  "sha256": "c2ad6a204fa7e5129632f8a6af4150d43e498003321264ff2f274f59afdfe47b",
-  "size": 2719017,
+  "versionCode": 221,
+  "versionName": "1.12.1",
+  "apkUrl": "https://raw.githubusercontent.com/deva291096/warkop-xau-update./main/Warkop-XAU-Signal-v1.12.1.apk",
+  "sha256": "73e4e9a5db1d968e59dd5ebb108d1790bc97c5a7dd095a2b1edd4e5e90501967",
+  "size": 2719553,
   "minVersionCode": 0,
   "notes": [
-    "Program Affiliator baru: menu Akun > Program Affiliator berisi aturan, pendaftaran lewat WhatsApp, kode undangan pribadi, dan dashboard saldo.",
-    "Saat daftar akun baru ada kolom Kode undangan (opsional) untuk mengisi kode affiliator.",
-    "Fee affiliator 30% (Rp 60.000) per member yang menjadi PRO, masuk otomatis ke saldo pada aktivasi PRO pertama.",
-    "Tombol Cairkan fee untuk meminta pencairan kapan saja, tanpa batas minimal."
+    "Kode undangan affiliator kini dibuat otomatis oleh aplikasi setelah admin menyetujui (tidak perlu diketik manual).",
+    "Setelah menekan Cairkan fee, WhatsApp ke admin terbuka otomatis dengan pesan terisi untuk konfirmasi pencairan.",
+    "Aturan Program Affiliator diperjelas."
   ]
 }
