@@ -1,13 +1,13 @@
 {
-  "versionCode": 221,
-  "versionName": "1.12.1",
-  "apkUrl": "https://raw.githubusercontent.com/deva291096/warkop-xau-update./main/Warkop-XAU-Signal-v1.12.1.apk",
-  "sha256": "73e4e9a5db1d968e59dd5ebb108d1790bc97c5a7dd095a2b1edd4e5e90501967",
-  "size": 2719553,
+  "versionCode": 230,
+  "versionName": "1.13.0",
+  "apkUrl": "https://raw.githubusercontent.com/deva291096/warkop-xau-update./main/Warkop-XAU-Signal-v1.13.0.apk",
+  "sha256": "d16f6b08157144c064d6042ba0858a9e71bf25d89609ced7dd0beac0fee41c59",
+  "size": 2720981,
   "minVersionCode": 0,
   "notes": [
-    "Kode undangan affiliator kini dibuat otomatis oleh aplikasi setelah admin menyetujui (tidak perlu diketik manual).",
-    "Setelah menekan Cairkan fee, WhatsApp ke admin terbuka otomatis dengan pesan terisi untuk konfirmasi pencairan.",
-    "Aturan Program Affiliator diperjelas."
+    "Pendaftar baru kini harus di-ACC admin (Fahmi) lewat WhatsApp sebelum bisa membuka aplikasi. Tidak ada biaya untuk konfirmasi pendaftaran.",
+    "Member lama tidak terpengaruh dan tetap bisa masuk seperti biasa.",
+    "Layar persetujuan menampilkan ID akun, tombol WhatsApp admin, dan tombol Cek status."
   ]
 }
