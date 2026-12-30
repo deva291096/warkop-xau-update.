@@ -1,27 +1,5 @@
 {
  "v": 1,
- "groups": [
-  {
-   "key": "1798657200",
-   "t": 1798657200,
-   "titles": "FOMC Meeting Minutes",
-   "events": [
-    {
-     "title": "FOMC Meeting Minutes",
-     "forecast": "",
-     "previous": ""
-    }
-   ],
-   "res": {
-    "arah": "SELL",
-    "conf": 81,
-    "spike": "TURUN",
-    "reason": "Berita FOMC hawkish dan tekanan dolar bikin emas makin nyungsep ke support bawah.",
-    "mode": "ai",
-    "ts": 1798652294,
-    "final": false
-   }
-  }
- ],
- "updated": 1798652294
+ "groups": [],
+ "updated": 1798671393
 }
