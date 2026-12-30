@@ -1,20 +1,15 @@
 {
-  "versionCode": 252,
-  "versionName": "2.5.2",
+  "versionCode": 260,
+  "versionName": "2.6.0",
   "windows": {
-    "url": "https://raw.githubusercontent.com/deva291096/warkop-xau-update./main/donposal/Donposal-v2.5.2.exe",
-    "sha256": "fe415942ceb15b0f447f9b19abd96a59660d67bd532ad0fed94e56f2a13af252",
-    "size": 36066304
-  },
-  "macos": {
-    "url": "https://raw.githubusercontent.com/deva291096/warkop-xau-update./main/donposal/Donposal-v2.5.2-macOS.zip",
-    "sha256": "184bfd6b01b51acd9a3f4f76316bdb8cf7c44332e3c3db4ee07ab77afb6a8f18",
-    "size": 31589341
+    "url": "https://raw.githubusercontent.com/deva291096/warkop-xau-update./main/donposal/Donposal-v2.6.0.exe",
+    "sha256": "51ff0123e53b75725f8323f15e5210160da38a9f5fbe7aa7bc70b55aef8eb55f",
+    "size": 43620864
   },
   "notes": [
-    "Stop loss sekarang di tepi zona Donposal: BUY di bawah batas bawah zona, SELL di atas batas atas zona (ditambah toleransi zona dan buffer), untuk gaya SWING maupun HARIAN.",
-    "TP tetap skala 1:1 terhadap SL. Jadi jarak entry ke TP sama dengan entry ke SL di tepi zona.",
-    "Bila SL di tepi zona terlalu jauh (melebihi batas risiko x ATR), pair tetap di-SKIP seperti sebelumnya.",
-    "Bisa diubah di Pengaturan, bagian TP/SL (mode SL)."
+    "Baru: layar awal pilih \"Mode Donposal\" atau \"Mode Signal All Pair\".",
+    "Mode Signal All Pair: signal Scalping/Intraday/Swing untuk emas, perak, minyak, forex, dan crypto. Candle dan harga langsung dari MT5, kalender berita dan Prediksi High News, riwayat signal.",
+    "Baru: daftar / masuk dengan email dan kata sandi (data member sama dengan Donposal APK). Satu akun membuka dua mode. Akun baru menunggu persetujuan admin.",
+    "Mode Donposal tidak berubah. Tombol \"Ganti mode\" untuk pindah mode."
   ]
 }
