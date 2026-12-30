@@ -14,14 +14,14 @@
    ],
    "res": {
     "arah": "SELL",
-    "conf": 68,
+    "conf": 76,
     "spike": "TURUN",
-    "reason": "Fomc minutes hawkish bikin dolar ngamuk, emas amblas kena profit taking dan breakdown pola wedge.",
+    "reason": "Notulen FOMC berpotensi hawkish dan sentimen dolar kuat, ditambah teknikal wedge breakdown, bikin emas makin tertekan turun.",
     "mode": "ai",
-    "ts": 1798599266,
+    "ts": 1798625177,
     "final": false
    }
   }
  ],
- "updated": 1798599266
+ "updated": 1798625177
 }
