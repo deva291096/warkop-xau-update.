@@ -14,14 +14,14 @@
    ],
    "res": {
     "arah": "SELL",
-    "conf": 76,
+    "conf": 81,
     "spike": "TURUN",
-    "reason": "Notulen FOMC berpotensi hawkish dan sentimen dolar kuat, ditambah teknikal wedge breakdown, bikin emas makin tertekan turun.",
+    "reason": "Berita FOMC hawkish dan tekanan dolar bikin emas makin nyungsep ke support bawah.",
     "mode": "ai",
-    "ts": 1798625177,
+    "ts": 1798652294,
     "final": false
    }
   }
  ],
- "updated": 1798625177
+ "updated": 1798652294
 }
