@@ -14,14 +14,14 @@
    ],
    "res": {
     "arah": "SELL",
-    "conf": 35,
+    "conf": 68,
     "spike": "TURUN",
-    "reason": "FOMC minutes hawkish bikin USD kuat, emas tertekan jebol support di bawah. (Catatan: hitungan berita berbeda arah, jadi keyakinan diturunkan.)",
+    "reason": "Fomc minutes hawkish bikin dolar ngamuk, emas amblas kena profit taking dan breakdown pola wedge.",
     "mode": "ai",
-    "ts": 1798583314,
+    "ts": 1798599266,
     "final": false
    }
   }
  ],
- "updated": 1798583314
+ "updated": 1798599266
 }
