@@ -1,13 +1,14 @@
 {
-  "versionCode": 230,
-  "versionName": "1.13.0",
-  "apkUrl": "https://raw.githubusercontent.com/deva291096/warkop-xau-update./main/Warkop-XAU-Signal-v1.13.0.apk",
-  "sha256": "d16f6b08157144c064d6042ba0858a9e71bf25d89609ced7dd0beac0fee41c59",
-  "size": 2720981,
+  "versionCode": 231,
+  "versionName": "1.14.0",
+  "apkUrl": "https://raw.githubusercontent.com/deva291096/warkop-xau-update./main/Warkop-XAU-Signal-v1.14.0.apk",
+  "sha256": "a7b0d758366f4d6cf0bcad7d3cafb650b5ca6e3ad40a725438ea65d85bc67fe5",
+  "size": 2732133,
   "minVersionCode": 0,
   "notes": [
-    "Pendaftar baru kini harus di-ACC admin (Fahmi) lewat WhatsApp sebelum bisa membuka aplikasi. Tidak ada biaya untuk konfirmasi pendaftaran.",
-    "Member lama tidak terpengaruh dan tetap bisa masuk seperti biasa.",
-    "Layar persetujuan menampilkan ID akun, tombol WhatsApp admin, dan tombol Cek status."
+    "Mesin signal ditingkatkan: status setup (Breakout, Retest, Terlambat, Jebakan sweep, Sideways), filter counter-trend timeframe besar, dan Gold lebih stabil (SL lebih lega).",
+    "Baru: Lampu Hijau Entry di kartu signal: \"Momen entry optimal\", \"Tunggu koreksi\" (lengkap dengan area antre limit), atau \"Tahan entry\".",
+    "Baru: konfluensi eksternal otomatis per jenis pair (DXY, US10Y, VIX, kekuatan mata uang, whale/retail crypto, funding) yang menambah atau mengurangi keyakinan.",
+    "Tab Prediksi High News menampilkan posisi besar emas (COT CFTC) mingguan."
   ]
 }
