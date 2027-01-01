@@ -1,15 +1,14 @@
 {
-  "versionCode": 240,
-  "versionName": "1.15.0",
-  "apkUrl": "https://raw.githubusercontent.com/deva291096/warkop-xau-update./main/Warkop-XAU-Signal-v1.15.0.apk",
-  "sha256": "f90b76e2c3ea3ae54612ab8bfa7f335f361e9f9c9add27b072997fb2ed79a49a",
-  "size": 2739953,
+  "versionCode": 250,
+  "versionName": "1.16.0",
+  "apkUrl": "https://raw.githubusercontent.com/deva291096/warkop-xau-update./main/Warkop-XAU-Signal-v1.16.0.apk",
+  "sha256": "d023e12d4415734e401c38c8e86fe33fb329b35bd0843e39f26c42189c03c693",
+  "size": 2741497,
   "minVersionCode": 0,
   "notes": [
-    "Baru: deteksi Harmonic Pattern (XABCD) untuk semua pair dan semua mode: Gartley, Bat, Alt. Bat, Butterfly, Crab, Deep Crab, dan Cypher, bullish maupun bearish.",
-    "Harmonic dianggap siap hanya bila harga sudah masuk zona PRZ DAN muncul pantulan nyata di 1-2 candle terakhir. Bila searah signal, keyakinan naik dan muncul tag konfirmasi; bila berlawanan, muncul peringatan keras dan signal ditahan.",
-    "Pola yang masih menuju titik D tampil sebagai radar: zona PRZ jadi target / batas waspada, tanpa perintah antre order.",
-    "Mini-chart punya tombol XABCD: kaki X-A-B-C-D, kotak PRZ, dan huruf titik. Kartu \"Harmonic Pattern\" menampilkan nama pola, timeframe, status, rasio, dan area PRZ.",
-    "Fitur lain tidak berubah."
+    "Baru: R:R lebih besar untuk setup terbaik. Bila Harmonic sudah memantul di PRZ searah signal (atau setup sedang di momen entry optimal), SL dirapatkan di balik titik D Harmonic dan target diperpanjang ke TP3 (sampai R:R 1:3).",
+    "TP3 hanya muncul bila jalan ke sana bersih dari tembok Resistance/Supply atau Support/Demand. Bila ada tembok, TP3 dipendekkan tepat di depannya.",
+    "Ada kartu \"Kenapa R:R lebih besar?\" yang menjelaskan alasannya, lengkap dengan saran amankan sebagian di TP1 lalu geser SL ke entry.",
+    "Signal biasa tidak berubah: SL dan target tetap standar."
   ]
 }
