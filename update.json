@@ -1,14 +1,15 @@
 {
-  "versionCode": 231,
-  "versionName": "1.14.0",
-  "apkUrl": "https://raw.githubusercontent.com/deva291096/warkop-xau-update./main/Warkop-XAU-Signal-v1.14.0.apk",
-  "sha256": "a7b0d758366f4d6cf0bcad7d3cafb650b5ca6e3ad40a725438ea65d85bc67fe5",
-  "size": 2732133,
+  "versionCode": 240,
+  "versionName": "1.15.0",
+  "apkUrl": "https://raw.githubusercontent.com/deva291096/warkop-xau-update./main/Warkop-XAU-Signal-v1.15.0.apk",
+  "sha256": "f90b76e2c3ea3ae54612ab8bfa7f335f361e9f9c9add27b072997fb2ed79a49a",
+  "size": 2739953,
   "minVersionCode": 0,
   "notes": [
-    "Mesin signal ditingkatkan: status setup (Breakout, Retest, Terlambat, Jebakan sweep, Sideways), filter counter-trend timeframe besar, dan Gold lebih stabil (SL lebih lega).",
-    "Baru: Lampu Hijau Entry di kartu signal: \"Momen entry optimal\", \"Tunggu koreksi\" (lengkap dengan area antre limit), atau \"Tahan entry\".",
-    "Baru: konfluensi eksternal otomatis per jenis pair (DXY, US10Y, VIX, kekuatan mata uang, whale/retail crypto, funding) yang menambah atau mengurangi keyakinan.",
-    "Tab Prediksi High News menampilkan posisi besar emas (COT CFTC) mingguan."
+    "Baru: deteksi Harmonic Pattern (XABCD) untuk semua pair dan semua mode: Gartley, Bat, Alt. Bat, Butterfly, Crab, Deep Crab, dan Cypher, bullish maupun bearish.",
+    "Harmonic dianggap siap hanya bila harga sudah masuk zona PRZ DAN muncul pantulan nyata di 1-2 candle terakhir. Bila searah signal, keyakinan naik dan muncul tag konfirmasi; bila berlawanan, muncul peringatan keras dan signal ditahan.",
+    "Pola yang masih menuju titik D tampil sebagai radar: zona PRZ jadi target / batas waspada, tanpa perintah antre order.",
+    "Mini-chart punya tombol XABCD: kaki X-A-B-C-D, kotak PRZ, dan huruf titik. Kartu \"Harmonic Pattern\" menampilkan nama pola, timeframe, status, rasio, dan area PRZ.",
+    "Fitur lain tidak berubah."
   ]
 }
