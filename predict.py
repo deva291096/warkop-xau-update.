@@ -257,6 +257,23 @@ def run_group(g, now, final, state):
     if final and rec and rec.get('res') and rec['res']['arah'] != res['arah']: res['changed'] = rec['res']['arah']
     state[g['key']] = {'t': g['t'], 'final': bool(final), 'res': res}
 
+def cot_gold():
+    """CFTC Commitment of Traders emas (COMEX, kode 088691), posisi Managed Money. Data mingguan, gratis, tanpa kunci.
+    Gagal / format berubah -> None (berkas lama dipertahankan). Ditampilkan sebagai konteks saja, tidak mengubah hitungan prediksi."""
+    url = 'https://publicreporting.cftc.gov/resource/72hh-3qpy.json?cftc_contract_market_code=088691&$order=report_date_as_yyyy_mm_dd%20DESC&$limit=2'
+    try:
+        st, tx = http(url, {'User-Agent': 'Mozilla/5.0', 'Accept': 'application/json'}, None, 15)
+        if st != 200: return None
+        rows = json.loads(tx)
+        net = lambda r: int(float(r['m_money_positions_long_all'])) - int(float(r['m_money_positions_short_all']))
+        a = rows[0]; n0 = net(a); n1 = net(rows[1]) if len(rows) > 1 else None
+        chg = (n0 - n1) if n1 is not None else None
+        bias = 'Netral' if not chg else ('Bullish' if chg > 0 else 'Bearish')
+        return {'date': str(a['report_date_as_yyyy_mm_dd'])[:10], 'long': int(float(a['m_money_positions_long_all'])), 'short': int(float(a['m_money_positions_short_all'])),
+                'net': n0, 'chg': chg, 'bias': bias}
+    except Exception:
+        return None
+
 def due(g, rec, now):
     dt = g['t'] - now
     if dt <= 0: return None
@@ -314,7 +331,9 @@ def main():
     keep = {g['key'] for g in gs}
     state = {k: v for k, v in state.items() if k in keep}
     new = {'v': 1, 'groups': build_output(gs, state)}
-    if new['groups'] != old.get('groups') or old.get('v') != 1:
+    cot = cot_gold() or old.get('cot')                         # COT mingguan; gagal ambil -> pakai yang lama
+    if cot: new['cot'] = cot
+    if new['groups'] != old.get('groups') or old.get('v') != 1 or new.get('cot') != old.get('cot'):
         new['updated'] = now
         with open(OUT, 'w', encoding='utf-8') as fh: json.dump(new, fh, ensure_ascii=False, indent=1)
         print('prediksi.json diperbarui: %d grup, %d dihitung, AI: %s' % (len(gs), n, AI.status or '-'))
