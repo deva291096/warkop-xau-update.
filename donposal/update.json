@@ -1,15 +1,16 @@
 {
-  "versionCode": 260,
-  "versionName": "2.6.0",
+  "versionCode": 261,
+  "versionName": "2.6.1",
   "windows": {
-    "url": "https://raw.githubusercontent.com/deva291096/warkop-xau-update./main/donposal/Donposal-v2.6.0.exe",
-    "sha256": "51ff0123e53b75725f8323f15e5210160da38a9f5fbe7aa7bc70b55aef8eb55f",
-    "size": 43620864
+    "url": "https://raw.githubusercontent.com/deva291096/warkop-xau-update./main/donposal/Donposal-v2.6.1.exe",
+    "sha256": "0b8d0f27d6ae20df093b14f0c9d50fde439efc60bccd48e071b2d59e724b6e9e",
+    "size": 43641856
   },
   "notes": [
-    "Baru: layar awal pilih \"Mode Donposal\" atau \"Mode Signal All Pair\".",
-    "Mode Signal All Pair: signal Scalping/Intraday/Swing untuk emas, perak, minyak, forex, dan crypto. Candle dan harga langsung dari MT5, kalender berita dan Prediksi High News, riwayat signal.",
-    "Baru: daftar / masuk dengan email dan kata sandi (data member sama dengan Donposal APK). Satu akun membuka dua mode. Akun baru menunggu persetujuan admin.",
-    "Mode Donposal tidak berubah. Tombol \"Ganti mode\" untuk pindah mode."
+    "Tampilan login, pemilih mode, dan mode Signal All Pair dirapikan: huruf lebih besar (ukuran PC) dan warna sama dengan Donposal.",
+    "Tombol \"Ganti mode\" kini ada di header Mode Donposal.",
+    "Mode Signal All Pair: tombol \"Open langsung di MT5\" (pilih TP1/TP2, lot otomatis dari risiko Donposal atau isi sendiri), tidak membuka dobel bila pair sudah punya posisi.",
+    "Mode Donposal: pair yang sudah punya posisi terbuka di MT5 (juga dari sebelum update/restart) tidak dicari entry lagi, jadi tidak ada posisi dobel.",
+    "Simbol MT5 dikenali dengan suffix/prefix apa pun (XAUUSDm, XAUUSD.a, #XAUUSD, GOLD#, dll)."
   ]
 }
